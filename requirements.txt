@@ -1,0 +1,6 @@
+pydantic
+pydantic-settings
+PyYAML
+MetaTrader5; platform_system == "Windows"
+requests
+

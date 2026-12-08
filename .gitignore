@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Logs & local configs
+*.log
+*.tmp
+.env
+.env.*
+*.env
+.envrc
+*.pem
+*.key
+*.crt
+*.p12
+
+# Editors/OS
+.vscode/
+.history/
+.DS_Store
+Thumbs.db
